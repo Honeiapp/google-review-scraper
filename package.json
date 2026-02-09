@@ -2,9 +2,9 @@
   "name": "google-review-scraper",
   "version": "1.0.0",
   "description": "🔥 The most powerful Google review scraper with a gorgeous CLI interface",
-  "main": "scraper.js",
+  "main": "scraper.jcds",
   "scripts": {
-    "start": "node scraper.js",
+    "start": "node src/scraper.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
@@ -22,19 +22,24 @@
     "node": ">=18.0.0"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.985.0",
+    "@aws-sdk/client-secrets-manager": "^3.985.0",
     "axios": "^1.13.4",
     "chalk": "^4.1.2",
     "cli-progress": "^3.12.0",
     "cli-table3": "^0.6.3",
+    "datadog-winston": "^1.6.0",
+    "dotenv": "^17.2.4",
     "figlet": "^1.7.0",
     "gradient-string": "^2.0.2",
-    "inquirer": "^8.2.5",
-    "js-yaml": "^4.1.0",
     "ora": "^5.4.1",
     "puppeteer": "^24.36.1",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2",
     "winston": "^3.11.0",
     "yargs": "^17.7.2"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2"
   }
 }
